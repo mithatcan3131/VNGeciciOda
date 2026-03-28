@@ -1,0 +1,34 @@
+{
+  "name": "discord_temp_vcs",
+  "version": "1.1.1",
+  "description": "Discord Temp voice bot, that makes voice channel easy to create, manage, and change regions.",
+  "main": "tempVCs.js",
+  "scripts": {
+    "test": "node tempVCs.js",
+    "start": "node tempVCs.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/InterfaceGUI/DiscordTempVCs.git"
+  },
+  "keywords": [
+    "Discord_Bot",
+    "Discord-js-v14",
+    "Discord_Buttons",
+    "TempVCs",
+    "24/7_Online",
+    "Button_interactions"
+  ],
+  "author": "Larshagrid",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/InterfaceGUI/DiscordTempVCs/issues"
+  },
+  "homepage": "https://github.com/InterfaceGUI/DiscordTempVCs",
+  "dependencies": {
+    "@discordjs/rest": "^2.1.0",
+    "discord-api-types": "^0.37.61",
+    "discord.js": "^14.11.1",
+    "level": "^8.0.0"
+  }
+}
